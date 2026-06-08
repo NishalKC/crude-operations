@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+    <div class="home">
+        
+                <a href="/" style="color: darkolivegreen; text-decoration: none;">Go back</a>
+        <div class="users">
+            <% users.forEach((user) => {%>
+                <div class="user">
+                        
+                        <img src="/images/hero.jpeg" alt="">
+                        <h1 name="name">Name:<%= user.name%></h1>
+                        <h1 name="age">Age: <%= user.age%></h1>
+                        <h1 name="password">password: <%= user.password%></h1>
+                        <div id="btn">
+                            <a href="/edit/<%= user.name%>" style="color: red;">Edit</a>
+                            <a href="/delete/<%= user.name%>" style="color: yellow;">Delete</a>
+                        </div>
+                    </div>
+                    <%}) %>
+
+            
+        </div>
+    </div>
+</body>
+</html>
